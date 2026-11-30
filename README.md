@@ -45,7 +45,7 @@ Bấm vào file trên GitHub để xem dạng bảng có ô tìm. AI đọc bả
 | Từ giao diện phần mềm | Microsoft Terminology |
 | Quản lý dự án | PMI Lexicon v5.0 (01/2026; không có bản tiếng Việt chính thức) |
 | Scrum | Scrum Guide 2020; bản tiếng Việt trên scrumguides.org là bản dịch cộng đồng |
-| Kanban | Kanban Guide 2025.5 (ProKanban); Kanban Method (Kanban University) là dòng riêng — PMI-ACP / Agile Practice Guide 2nd ed (2026) theo Kanban Method |
+| Kanban | Kanban Guide 2025.5 (ProKanban); Kanban Method (Kanban University) là dòng riêng — PMI-ACP ECO 2026 không chọn trường phái (chỉ ghi "Scrum, Kanban, and Lean"); sách tham khảo Agile Practice Guide 2nd ed (2026) gọi tên Kanban Method |
 | Tên sản phẩm Claude | Giữ tiếng Anh, giải nghĩa theo tài liệu Anthropic |
 | Jira | Giữ tiếng Anh: Jira chưa có giao diện tiếng Việt ([Atlassian](https://support.atlassian.com/atlassian-account/docs/manage-your-language-preferences/), kiểm 30/11/2026) |
 
