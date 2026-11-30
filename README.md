@@ -41,7 +41,7 @@ Bấm vào file trên GitHub để xem dạng bảng có ô tìm. AI đọc bả
 
 | Loại thuật ngữ | Chuẩn ưu tiên |
 |---|---|
-| Khái niệm AI | TCVN 13902:2023 (tương đương hoàn toàn ISO/IEC 22989:2022) |
+| Khái niệm AI | TCVN 13902:2023 (Lời nói đầu: hoàn toàn tương đương ISO/IEC 22989:2022) |
 | AI trong pháp luật | Luật Trí tuệ nhân tạo 134/2025/QH15, Điều 3 |
 | Từ giao diện phần mềm | Microsoft Terminology |
 | Quản lý dự án | PMI Lexicon v5.0 (01/2026; không có bản tiếng Việt chính thức) |
@@ -62,7 +62,17 @@ Kết quả thử 30/11/2026 (dán link raw của `pm-agile.csv`, hỏi 3 thuậ
 | ChatGPT (chatgpt.com, chế độ Medium) | Đọc được, đúng cả 3, ghi cả số dòng |
 | Gemini (gemini.google.com, chế độ Hydrogen) | Nói không mở được link, đề nghị dán nội dung hoặc tải file lên |
 
-Mỗi AI mới thử **1 cấu hình** (model + chế độ ghi trong bảng) → chưa kết luận cho cả ChatGPT hay Gemini; lần thử sau sẽ thử nhiều model/mức suy nghĩ và đo thời gian. Với Gemini: tải các file CSV lên chat hoặc vào Gem (chưa thử).
+Mỗi AI mới thử **1 cấu hình** (model + chế độ ghi trong bảng) → chưa kết luận cho cả ChatGPT hay Gemini; lần thử sau sẽ thử nhiều model/mức suy nghĩ và đo thời gian.
+
+Gemini, **tải file `pm-agile.csv` vào chat** (30/11/2026, gemini.google.com, cùng 3 thuật ngữ, câu hỏi "chỉ dựa vào file"):
+
+| Cấu hình | Kết quả |
+|---|---|
+| 4 Hydrogen, mức tư duy Thấp | Đúng cả 3 (kể cả ô `vi` trống), ~8 giây, có chạy code đọc file |
+| 4 Neon, mức tư duy Cao (lần 1) | Sau ~5 phút trả lời "không thể giúp việc đó" |
+| 4 Neon, mức tư duy Cao (lần 2) | Sau ~5 phút không có câu trả lời, chat không được lưu |
+
+→ Với Gemini, tải CSV lên chat ở chế độ nhanh chạy được; chế độ suy nghĩ sâu (Neon · Cao) 2/2 lần thất bại, chưa rõ do model hay do mức tư duy. Gem (gắn file làm Knowledge) chưa thử.
 
 Câu gợi ý dán vào chỉ dẫn (Claude: Instructions hoặc project instructions; ChatGPT: Custom instructions hoặc Project; Gemini: Gem):
 
