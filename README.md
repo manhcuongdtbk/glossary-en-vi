@@ -1,3 +1,66 @@
 # glossary-en-vi
 
-English–Vietnamese glossary (work in progress).
+Bộ đối chuẩn thuật ngữ Anh – Việt cho người và cho trợ lý AI (Claude, ChatGPT, Gemini…). Mỗi dòng ghi bản dịch, mức độ chuẩn của bản dịch, nguồn đối chuẩn và ngày kiểm.
+
+*English–Vietnamese glossary for people and AI assistants. Each row cites the standard it was checked against and the date.*
+
+## File
+
+| File | Mảng |
+|---|---|
+| [claude-ai-tools.csv](claude-ai-tools.csv) | Claude & công cụ AI |
+| [ai-general.csv](ai-general.csv) | AI chung |
+| [pm-agile.csv](pm-agile.csv) | Quản lý dự án & Agile |
+| [jira-software.csv](jira-software.csv) | Jira & phát triển phần mềm |
+
+Bấm vào file trên GitHub để xem dạng bảng có ô tìm. AI đọc bản thô (raw), ví dụ:
+`https://raw.githubusercontent.com/manhcuongdtbk/glossary-en-vi/main/claude-ai-tools.csv`
+
+## Cột
+
+| Cột | Ý nghĩa |
+|---|---|
+| `term` | Thuật ngữ tiếng Anh |
+| `vi` | Bản dịch tiếng Việt (trống nếu không dịch) |
+| `vi_status` | Mức độ chuẩn của bản dịch (bảng dưới) |
+| `keep_en` | `yes` = khi nói, viết thì giữ tiếng Anh (thường vì giao diện công cụ không có tiếng Việt); `no` = dùng tiếng Việt |
+| `definition_vi` | Giải nghĩa ngắn, viết lại bằng lời của repo này, không chép nguyên văn nguồn |
+| `standard` | Chuẩn hoặc tài liệu đã đối chiếu, kèm số điều khoản nếu có |
+| `source_url` | Nơi đã đọc nguồn (trống nếu chưa có nguồn) |
+| `checked_on` | Ngày kiểm (YYYY-MM-DD) |
+
+| `vi_status` | Nghĩa |
+|---|---|
+| `standard` | Bản dịch lấy từ chuẩn hoặc văn bản chính thức (TCVN, luật, Microsoft Terminology) |
+| `community` | Lấy từ bản dịch cộng đồng (vd. Scrum Guide tiếng Việt) |
+| `tentative` | Tạm dịch, chưa thấy trong chuẩn nào |
+| `none` | Không dịch, giữ tiếng Anh |
+
+## Chuẩn dịch theo loại
+
+| Loại thuật ngữ | Chuẩn ưu tiên |
+|---|---|
+| Khái niệm AI | TCVN 13902:2023 (tương đương hoàn toàn ISO/IEC 22989:2022) |
+| AI trong pháp luật | Luật Trí tuệ nhân tạo 134/2025/QH15, Điều 3 |
+| Từ giao diện phần mềm | Microsoft Terminology |
+| Quản lý dự án | PMI Lexicon (không có bản tiếng Việt chính thức) |
+| Scrum | Scrum Guide 2020; bản tiếng Việt trên scrumguides.org là bản dịch cộng đồng |
+| Kanban | Kanban Guide 2025.5 (ProKanban); Kanban Method (Kanban University) là dòng riêng |
+| Tên sản phẩm Claude | Giữ tiếng Anh, giải nghĩa theo tài liệu Anthropic |
+| Jira | Giữ tiếng Anh: Jira chưa có giao diện tiếng Việt (Atlassian, kiểm 30/11/2026) |
+
+Hai chuẩn lệch nhau thì ghi cả hai trong `standard` và nói rõ trong `definition_vi`.
+
+## Dùng với trợ lý AI
+
+> Phần này đang thử (30/11/2026); xem lịch sử commit để biết kết quả.
+
+Câu gợi ý dán vào chỉ dẫn (Claude: Instructions hoặc project instructions; ChatGPT: Custom instructions hoặc Project; Gemini: Gem):
+
+```
+Khi dùng thuật ngữ thuộc Claude & công cụ AI, AI chung, quản lý dự án & Agile, Jira & phát triển phần mềm: tra https://github.com/manhcuongdtbk/glossary-en-vi (file CSV, đọc bản raw). keep_en = yes thì giữ tiếng Anh; ngược lại dùng cột vi. Lần đầu dùng một thuật ngữ thì giải nghĩa ngắn theo definition_vi. Thuật ngữ chưa có trong repo thì nói rõ là tạm dịch.
+```
+
+## Bản quyền nguồn
+
+Repo chỉ dùng tên thuật ngữ và tự viết lại phần giải nghĩa. PMI Lexicon không cho chép hay dịch định nghĩa khi chưa xin phép, nên dòng nguồn PMI chỉ ghi là thuật ngữ có trong Lexicon. Scrum Guide (CC BY-SA 4.0) và Kanban Guide (CC BY 4.0) được ghi nguồn ở từng dòng.

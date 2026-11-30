@@ -1,0 +1,23 @@
+term,vi,vi_status,keep_en,definition_vi,standard,source_url,checked_on
+work item,khoản mục công việc,standard,yes,"Tên chung trong Jira cho mọi việc được theo dõi (Epic, Task, Bug…); thay cho 'issue' từ 2025, JQL và API vẫn dùng 'issue'.",Atlassian (bài thông báo trên Atlassian Community); Microsoft Terminology (bản dịch),https://community.atlassian.com/t5/Jira-articles/It-s-here-Work-is-the-new-collective-term-for-all-items-you/ba-p/2954892,2026-11-30
+space,,none,yes,Tên giao diện Jira Cloud đang dùng cho project (nút 'Create space'); JQL vẫn viết 'project'.,Đã thử trên Jira Cloud 30/11/2026,,2026-11-30
+Epic,,none,yes,"Việc lớn, chia thành nhiều việc nhỏ hơn, có thể kéo dài nhiều Sprint. Microsoft dịch 'ý tưởng bao quát'.",PMI Lexicon; Microsoft Terminology,https://learn.microsoft.com/globalization/reference/microsoft-terminology,2026-11-30
+Story (user story),câu chuyện người dùng,standard,yes,Mô tả ngắn một nhu cầu theo góc nhìn người dùng.,Microsoft Terminology; PMI Lexicon,https://learn.microsoft.com/globalization/reference/microsoft-terminology,2026-11-30
+Task,tác vụ,standard,yes,Loại work item cho một việc cần làm.,Microsoft Terminology,https://learn.microsoft.com/globalization/reference/microsoft-terminology,2026-11-30
+Subtask,tác vụ con,standard,yes,Việc nhỏ nằm dưới một work item khác (vd. dưới Task).,Microsoft Terminology,https://learn.microsoft.com/globalization/reference/microsoft-terminology,2026-11-30
+Bug,lỗi,tentative,yes,Loại work item cho lỗi phần mềm cần sửa. Microsoft dịch 'bọ'.,Microsoft Terminology,https://learn.microsoft.com/globalization/reference/microsoft-terminology,2026-11-30
+board,bảng,tentative,yes,"Màn hình cột trạng thái cho thấy work item đi qua workflow (Scrum board, Kanban board).",Kanban Guide 2025.5 (Kanban board),https://kanbanguides.org/the-kanban-guide/,2026-11-30
+workflow,dòng công việc,standard,yes,Chuỗi trạng thái và bước chuyển một work item đi qua.,Microsoft Terminology,https://learn.microsoft.com/globalization/reference/microsoft-terminology,2026-11-30
+status,trạng thái,tentative,yes,"Vị trí hiện tại của work item trong workflow (To Do, In Progress, Done…).",chưa có nguồn chuẩn,,2026-11-30
+transition,bước chuyển,tentative,yes,Thao tác đưa work item từ trạng thái này sang trạng thái khác.,chưa có nguồn chuẩn,,2026-11-30
+label,nhãn,standard,yes,"Từ khoá gắn vào work item để lọc, nhóm.",Microsoft Terminology,https://learn.microsoft.com/globalization/reference/microsoft-terminology,2026-11-30
+JQL (Jira Query Language),,none,yes,Ngôn ngữ truy vấn để tìm work item trong Jira.,Atlassian,https://community.atlassian.com/t5/Jira-articles/It-s-here-Work-is-the-new-collective-term-for-all-items-you/ba-p/2954892,2026-11-30
+assignee,người được chỉ định,standard,yes,Người được giao làm work item.,Microsoft Terminology,https://learn.microsoft.com/globalization/reference/microsoft-terminology,2026-11-30
+reporter,người báo cáo,tentative,yes,Người tạo work item (tạo qua connector thì là tài khoản đã kết nối).,chưa có nguồn chuẩn,,2026-11-30
+automation,tự động hoá,standard,yes,Quy tắc tự chạy khi có sự kiện (trigger → điều kiện → hành động).,TCVN 13902:2023 3.1.7 (bản dịch 'tự động hóa'),https://caselaw.vn/van-ban-phap-luat/462544-tieu-chuan-quoc-gia-tcvn-13902-2023-iso-iec-22989-2022-ve-cong-nghe-thong-tin-tri-tue-nhan-tao-cac-khai-niem-va-thuat-ngu-tri-tue-nhan-tao-nam-2023,2026-11-30
+dashboard,bảng điều khiển,standard,yes,"Trang tổng hợp số liệu, biểu đồ.",Microsoft Terminology,https://learn.microsoft.com/globalization/reference/microsoft-terminology,2026-11-30
+repository (repo),kho lưu trữ,standard,yes,Nơi lưu mã nguồn và lịch sử thay đổi (vd. trên GitHub).,Microsoft Terminology,https://learn.microsoft.com/globalization/reference/microsoft-terminology,2026-11-30
+branch,nhánh,standard,yes,Dòng phát triển tách riêng trong repository.,Microsoft Terminology,https://learn.microsoft.com/globalization/reference/microsoft-terminology,2026-11-30
+commit,cam kết,standard,yes,Một lần ghi thay đổi vào lịch sử repository. Dân dev thường giữ 'commit'.,Microsoft Terminology,https://learn.microsoft.com/globalization/reference/microsoft-terminology,2026-11-30
+pull request (PR),yêu cầu kéo,standard,yes,"Đề nghị gộp thay đổi từ một branch vào branch khác, để xem xét trước khi gộp.",Microsoft Terminology,https://learn.microsoft.com/globalization/reference/microsoft-terminology,2026-11-30
+deployment,triển khai,standard,yes,Đưa phiên bản phần mềm lên môi trường chạy thật hoặc thử.,Microsoft Terminology,https://learn.microsoft.com/globalization/reference/microsoft-terminology,2026-11-30
