@@ -45,7 +45,7 @@ Bấm vào file trên GitHub để xem dạng bảng có ô tìm. AI đọc bả
 | Từ giao diện phần mềm | Microsoft Terminology |
 | Quản lý dự án | PMI Lexicon v5.0 (01/2026; không có bản tiếng Việt chính thức) |
 | Scrum | Scrum Guide 2020; bản tiếng Việt trên scrumguides.org là bản dịch cộng đồng |
-| Kanban | Kanban Guide 2025.5 (ProKanban); Kanban Method (Kanban University) là dòng riêng — PMI-ACP ECO (bản March 2026) chỉ ghi "Kanban" chung, không gọi tên Kanban Guide hay Kanban Method; sách tham khảo Agile Practice Guide 2nd ed (2026) gọi tên Kanban Method |
+| Kanban | Kanban Guide 2025.5 (ProKanban); Kanban Method (Kanban University) là dòng riêng — PMI-ACP: ECO (bản March 2026) chỉ ghi "Kanban" chung; Agile Practice Guide 2nd ed (2026) gọi tên Kanban Method; tài liệu PMI Authorized PMI-ACP Exam Prep (2024) dùng **cả hai** (Kanban Guide của Vacanti & Coleman cho workflow, SLE, WIP; Kanban Method của Anderson cho principles, general practices) |
 | Tên sản phẩm Claude | Giữ tiếng Anh, giải nghĩa theo tài liệu Anthropic |
 | Jira | Giữ tiếng Anh: Jira chưa có giao diện tiếng Việt ([Atlassian](https://support.atlassian.com/atlassian-account/docs/manage-your-language-preferences/), kiểm 30/11/2026) |
 
@@ -61,7 +61,7 @@ Kết quả thử 30/11/2026 (dán link raw của `pm-agile.csv`, hỏi 3 thuậ
 | ChatGPT (chatgpt.com, chế độ Medium) | Đọc được, đúng cả 3, ghi cả số dòng |
 | Gemini (gemini.google.com, chế độ Hydrogen) | Nói không mở được link, đề nghị dán nội dung hoặc tải file lên |
 
-Với Gemini: tải các file CSV lên chat hoặc vào Gem (chưa thử).
+Mỗi AI mới thử **1 cấu hình** (model + chế độ ghi trong bảng) → chưa kết luận cho cả ChatGPT hay Gemini; lần thử sau sẽ thử nhiều model/mức suy nghĩ và đo thời gian. Với Gemini: tải các file CSV lên chat hoặc vào Gem (chưa thử).
 
 Câu gợi ý dán vào chỉ dẫn (Claude: Instructions hoặc project instructions; ChatGPT: Custom instructions hoặc Project; Gemini: Gem):
 
