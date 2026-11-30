@@ -1,6 +1,6 @@
 glossary-en-vi (c) 2026 Bui Manh Cuong
 
-This work is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+This work (except pmi-lexicon-vi.csv, see below) is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
 To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/
 
 Third-party sources cited in the CSV files keep their own licenses and terms
@@ -8,3 +8,7 @@ Third-party sources cited in the CSV files keep their own licenses and terms
 PMI Lexicon v5.0: licensed for personal use only; no distribution, reproduction or modification;
 republishing needs PMI's written permission). This repo does not copy their text: definitions are
 written independently, then checked against the sources' meaning.
+
+pmi-lexicon-vi.csv is an unofficial Vietnamese translation of definitions from the PMI Lexicon of
+Project Management Terms v5.0 (c) Project Management Institute, Inc. It is NOT covered by CC BY 4.0,
+is not endorsed by PMI, and will be removed at PMI's request.

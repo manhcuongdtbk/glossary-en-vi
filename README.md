@@ -69,6 +69,10 @@ Câu gợi ý dán vào chỉ dẫn (Claude: Instructions hoặc project instruc
 Khi dùng thuật ngữ thuộc Claude & công cụ AI, AI chung, quản lý dự án & Agile, Jira & phát triển phần mềm: tra https://github.com/manhcuongdtbk/glossary-en-vi (file CSV, đọc bản raw). keep_en = yes thì giữ tiếng Anh; ngược lại dùng cột vi. Lần đầu dùng một thuật ngữ thì giải nghĩa ngắn theo definition_vi. Thuật ngữ chưa có trong repo thì nói rõ là tạm dịch.
 ```
 
+## Bản dịch PMI Lexicon (file riêng)
+
+[pmi-lexicon-vi.csv](pmi-lexicon-vi.csv): **bản dịch tiếng Việt không chính thức** định nghĩa của 15 thuật ngữ trong PMI Lexicon of Project Management Terms v5.0 (© Project Management Institute). PMI không duyệt bản dịch này; file **không thuộc** giấy phép CC BY của repo. Chủ repo quyết định đăng (30/11/2026) dù điều khoản Lexicon chỉ cấp quyền dùng cá nhân; nếu PMI yêu cầu, file sẽ được gỡ. Nguyên văn: tra Lexicon v5.0 theo tên mục.
+
 ## Bản quyền nguồn
 
 Repo chỉ dùng tên thuật ngữ và tự viết lại phần giải nghĩa. PMI Lexicon v5.0 chỉ cấp quyền dùng cá nhân, cấm chép, sửa, phân phối; muốn đăng lại phải được PMI cho phép bằng văn bản; cấm dùng để huấn luyện AI. Vì vậy dòng nguồn PMI không chép định nghĩa: giải nghĩa viết theo cách riêng (ví dụ, cấu trúc câu khác) rồi đối chiếu ý với Lexicon v5.0 (30/11/2026). Muốn đọc nguyên văn: tra Lexicon theo tên mục. Repo là tài liệu tra cứu cho người và AI đọc khi trả lời, không dùng để huấn luyện AI. Scrum Guide (CC BY-SA 4.0) và Kanban Guide được ghi nguồn ở từng dòng. Trang Kanban Guide tự ghi 2 giấy phép (mục License: CC BY 4.0; mục Conventions: CC BY-SA 4.0) nên coi như CC BY-SA. Repo chỉ diễn đạt lại ý, không chép hay chuyển thể nguyên văn các tài liệu này, nên phần của repo vẫn dùng CC BY 4.0.
