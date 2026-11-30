@@ -47,7 +47,7 @@ Bấm vào file trên GitHub để xem dạng bảng có ô tìm. AI đọc bả
 | Scrum | Scrum Guide 2020; bản tiếng Việt trên scrumguides.org là bản dịch cộng đồng |
 | Kanban | Kanban Guide 2025.5 (ProKanban); Kanban Method (Kanban University) là dòng riêng |
 | Tên sản phẩm Claude | Giữ tiếng Anh, giải nghĩa theo tài liệu Anthropic |
-| Jira | Giữ tiếng Anh: Jira chưa có giao diện tiếng Việt (Atlassian, kiểm 30/11/2026) |
+| Jira | Giữ tiếng Anh: Jira chưa có giao diện tiếng Việt ([Atlassian](https://support.atlassian.com/atlassian-account/docs/manage-your-language-preferences/), kiểm 30/11/2026) |
 
 Hai chuẩn lệch nhau thì ghi cả hai trong `standard` và nói rõ trong `definition_vi`.
 
@@ -71,6 +71,6 @@ Khi dùng thuật ngữ thuộc Claude & công cụ AI, AI chung, quản lý d�
 
 ## Bản quyền nguồn
 
-Repo chỉ dùng tên thuật ngữ và tự viết lại phần giải nghĩa. PMI Lexicon không cho chép hay dịch định nghĩa khi chưa xin phép, nên dòng nguồn PMI chỉ ghi là thuật ngữ có trong Lexicon. Scrum Guide (CC BY-SA 4.0) và Kanban Guide (CC BY 4.0) được ghi nguồn ở từng dòng.
+Repo chỉ dùng tên thuật ngữ và tự viết lại phần giải nghĩa. PMI Lexicon không cho chép hay dịch định nghĩa khi chưa xin phép, nên dòng nguồn PMI chỉ ghi là thuật ngữ có trong Lexicon. Scrum Guide (CC BY-SA 4.0) và Kanban Guide được ghi nguồn ở từng dòng. Trang Kanban Guide tự ghi 2 giấy phép (mục License: CC BY 4.0; mục Conventions: CC BY-SA 4.0) nên coi như CC BY-SA. Repo chỉ diễn đạt lại ý, không chép hay chuyển thể nguyên văn các tài liệu này, nên phần của repo vẫn dùng CC BY 4.0.
 
 Nội dung repo: [CC BY 4.0](LICENSE) — dùng lại, sửa tự do, chỉ cần ghi nguồn.
