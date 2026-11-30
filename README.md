@@ -53,7 +53,15 @@ Hai chuẩn lệch nhau thì ghi cả hai trong `standard` và nói rõ trong `d
 
 ## Dùng với trợ lý AI
 
-> Phần này đang thử (30/11/2026); xem lịch sử commit để biết kết quả.
+Kết quả thử 30/11/2026 (dán link raw của `pm-agile.csv`, hỏi 3 thuật ngữ):
+
+| AI | Kết quả |
+|---|---|
+| Claude (claude.ai, Opus 5.5) | Đọc được, đúng cả 3 |
+| ChatGPT (chatgpt.com, chế độ Medium) | Đọc được, đúng cả 3, ghi cả số dòng |
+| Gemini (gemini.google.com, chế độ Hydrogen) | Nói không mở được link, đề nghị dán nội dung hoặc tải file lên |
+
+Với Gemini: tải các file CSV lên chat hoặc vào Gem (chưa thử).
 
 Câu gợi ý dán vào chỉ dẫn (Claude: Instructions hoặc project instructions; ChatGPT: Custom instructions hoặc Project; Gemini: Gem):
 
