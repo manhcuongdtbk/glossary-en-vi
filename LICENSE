@@ -6,7 +6,7 @@ To view a copy of this license, visit https://creativecommons.org/licenses/by/4.
 Third-party sources cited in the CSV files keep their own licenses and terms
 (e.g. Scrum Guide: CC BY-SA 4.0; Kanban Guide: the guide states both CC BY 4.0 and CC BY-SA 4.0;
 PMI Lexicon v5.0: licensed for personal use only; no distribution, reproduction or modification;
-republishing needs PMI's written permission). This repo does not copy their text: definitions are
+republishing needs PMI's written permission). Except pmi-lexicon-vi.csv, this repo does not copy their text: definitions are
 written independently, then checked against the sources' meaning.
 
 pmi-lexicon-vi.csv is an unofficial Vietnamese translation of definitions from the PMI Lexicon of
