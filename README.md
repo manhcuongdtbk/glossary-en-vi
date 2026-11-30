@@ -74,7 +74,7 @@ Gemini, **tải file `pm-agile.csv` vào chat** (30/11/2026, gemini.google.com, 
 
 → Mẫu nhỏ (n=1 và n=2): chế độ nhanh đọc đúng file; Neon · Cao 2/2 lần thất bại, chưa rõ do model, mức tư duy hay cách đưa file vào. Gem (gắn file làm Knowledge) chưa thử.
 
-Câu gợi ý dán vào chỉ dẫn (Claude: Instructions hoặc project instructions; ChatGPT: Custom instructions hoặc Project). Gemini không mở được link: tải các file CSV lên chat thay cho link (gắn vào Gem: chưa thử):
+Câu gợi ý dán vào chỉ dẫn (Claude: Instructions hoặc project instructions; ChatGPT: Custom instructions hoặc Project). Gemini không mở được link: tải các file CSV lên chat thay cho link (mới thử 1 lần ở chế độ nhanh, file đưa vào bằng script; gắn vào Gem: chưa thử):
 
 ```
 Khi dùng thuật ngữ thuộc Claude & công cụ AI, AI chung, quản lý dự án & Agile, Jira & phát triển phần mềm: tra https://github.com/manhcuongdtbk/glossary-en-vi (file CSV, đọc bản raw). keep_en = yes thì giữ tiếng Anh; ngược lại dùng cột vi. Lần đầu dùng một thuật ngữ thì giải nghĩa ngắn theo definition_vi. Thuật ngữ chưa có trong repo thì nói rõ là tạm dịch.
