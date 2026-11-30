@@ -71,6 +71,6 @@ Khi dùng thuật ngữ thuộc Claude & công cụ AI, AI chung, quản lý d�
 
 ## Bản quyền nguồn
 
-Repo chỉ dùng tên thuật ngữ và tự viết lại phần giải nghĩa. PMI Lexicon v5.0 chỉ cấp cho dùng cá nhân, không cho chép, sửa hay dịch khi chưa xin phép, nên dòng nguồn PMI chỉ ghi là thuật ngữ có trong Lexicon. Scrum Guide (CC BY-SA 4.0) và Kanban Guide được ghi nguồn ở từng dòng. Trang Kanban Guide tự ghi 2 giấy phép (mục License: CC BY 4.0; mục Conventions: CC BY-SA 4.0) nên coi như CC BY-SA. Repo chỉ diễn đạt lại ý, không chép hay chuyển thể nguyên văn các tài liệu này, nên phần của repo vẫn dùng CC BY 4.0.
+Repo chỉ dùng tên thuật ngữ và tự viết lại phần giải nghĩa. PMI Lexicon v5.0 chỉ cấp cho dùng cá nhân, không cho chép, sửa hay dịch khi chưa xin phép, nên dòng nguồn PMI không chép định nghĩa; giải nghĩa được viết lại rồi đối chiếu ý với Lexicon v5.0 (30/11/2026). Muốn đọc nguyên văn: tra Lexicon theo tên mục. Scrum Guide (CC BY-SA 4.0) và Kanban Guide được ghi nguồn ở từng dòng. Trang Kanban Guide tự ghi 2 giấy phép (mục License: CC BY 4.0; mục Conventions: CC BY-SA 4.0) nên coi như CC BY-SA. Repo chỉ diễn đạt lại ý, không chép hay chuyển thể nguyên văn các tài liệu này, nên phần của repo vẫn dùng CC BY 4.0.
 
 Nội dung repo: [CC BY 4.0](LICENSE) — dùng lại, sửa tự do, chỉ cần ghi nguồn.
