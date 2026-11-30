@@ -43,9 +43,9 @@ Bấm vào file trên GitHub để xem dạng bảng có ô tìm. AI đọc bả
 | Khái niệm AI | TCVN 13902:2023 (tương đương hoàn toàn ISO/IEC 22989:2022) |
 | AI trong pháp luật | Luật Trí tuệ nhân tạo 134/2025/QH15, Điều 3 |
 | Từ giao diện phần mềm | Microsoft Terminology |
-| Quản lý dự án | PMI Lexicon (không có bản tiếng Việt chính thức) |
+| Quản lý dự án | PMI Lexicon v5.0 (01/2026; không có bản tiếng Việt chính thức) |
 | Scrum | Scrum Guide 2020; bản tiếng Việt trên scrumguides.org là bản dịch cộng đồng |
-| Kanban | Kanban Guide 2025.5 (ProKanban); Kanban Method (Kanban University) là dòng riêng |
+| Kanban | Kanban Guide 2025.5 (ProKanban); Kanban Method (Kanban University) là dòng riêng — PMI-ACP / Agile Practice Guide 2nd ed (2026) theo Kanban Method |
 | Tên sản phẩm Claude | Giữ tiếng Anh, giải nghĩa theo tài liệu Anthropic |
 | Jira | Giữ tiếng Anh: Jira chưa có giao diện tiếng Việt ([Atlassian](https://support.atlassian.com/atlassian-account/docs/manage-your-language-preferences/), kiểm 30/11/2026) |
 
@@ -71,6 +71,6 @@ Khi dùng thuật ngữ thuộc Claude & công cụ AI, AI chung, quản lý d�
 
 ## Bản quyền nguồn
 
-Repo chỉ dùng tên thuật ngữ và tự viết lại phần giải nghĩa. PMI Lexicon không cho chép hay dịch định nghĩa khi chưa xin phép, nên dòng nguồn PMI chỉ ghi là thuật ngữ có trong Lexicon. Scrum Guide (CC BY-SA 4.0) và Kanban Guide được ghi nguồn ở từng dòng. Trang Kanban Guide tự ghi 2 giấy phép (mục License: CC BY 4.0; mục Conventions: CC BY-SA 4.0) nên coi như CC BY-SA. Repo chỉ diễn đạt lại ý, không chép hay chuyển thể nguyên văn các tài liệu này, nên phần của repo vẫn dùng CC BY 4.0.
+Repo chỉ dùng tên thuật ngữ và tự viết lại phần giải nghĩa. PMI Lexicon v5.0 chỉ cấp cho dùng cá nhân, không cho chép, sửa hay dịch khi chưa xin phép, nên dòng nguồn PMI chỉ ghi là thuật ngữ có trong Lexicon. Scrum Guide (CC BY-SA 4.0) và Kanban Guide được ghi nguồn ở từng dòng. Trang Kanban Guide tự ghi 2 giấy phép (mục License: CC BY 4.0; mục Conventions: CC BY-SA 4.0) nên coi như CC BY-SA. Repo chỉ diễn đạt lại ý, không chép hay chuyển thể nguyên văn các tài liệu này, nên phần của repo vẫn dùng CC BY 4.0.
 
 Nội dung repo: [CC BY 4.0](LICENSE) — dùng lại, sửa tự do, chỉ cần ghi nguồn.
